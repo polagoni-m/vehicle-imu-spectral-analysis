@@ -1,0 +1,727 @@
+{
+  "segments": {
+    "n_stopped": 5,
+    "stopped_s": 152.6,
+    "n_moving": 8,
+    "moving_s": 185.0,
+    "circles_s": 71.25,
+    "stopped_runs_s": [
+      [
+        104.5,
+        146.2
+      ],
+      [
+        309.0,
+        328.05
+      ],
+      [
+        587.2,
+        599.8
+      ],
+      [
+        613.93,
+        653.1
+      ],
+      [
+        810.53,
+        850.45
+      ]
+    ],
+    "moving_runs_s": [
+      [
+        77.25,
+        90.725
+      ],
+      [
+        169.8,
+        186.25
+      ],
+      [
+        208.43,
+        232.65
+      ],
+      [
+        238.4,
+        251.65
+      ],
+      [
+        258.1,
+        300.52
+      ],
+      [
+        376.18,
+        386.8
+      ],
+      [
+        778.55,
+        803.27
+      ],
+      [
+        867.98,
+        907.58
+      ]
+    ],
+    "gps_speed_max_m_s": 9.03
+  },
+  "spectra": {
+    "ax": {
+      "stopped": {
+        "total_rms_0.05-19.5Hz": 0.02041,
+        "noise_floor_psd_5-19.5Hz": 1.419e-05,
+        "noise_floor_density_sqrt": 0.003767,
+        "0.05-0.5Hz_rms": 0.002988,
+        "0.5-2.0Hz_rms": 0.005116,
+        "2.0-5.0Hz_rms": 0.01241,
+        "5.0-10.0Hz_rms": 0.01041,
+        "10.0-19.5Hz_rms": 0.01092,
+        "prominent_peaks": [
+          {
+            "f_hz": 2.9,
+            "prominence_db": 12.1
+          },
+          {
+            "f_hz": 4.5,
+            "prominence_db": 6.88
+          }
+        ]
+      },
+      "driving": {
+        "total_rms_0.05-19.5Hz": 0.3104,
+        "noise_floor_psd_5-19.5Hz": 0.001524,
+        "noise_floor_density_sqrt": 0.03904,
+        "0.05-0.5Hz_rms": 0.2189,
+        "0.5-2.0Hz_rms": 0.1022,
+        "2.0-5.0Hz_rms": 0.1091,
+        "5.0-10.0Hz_rms": 0.1137,
+        "10.0-19.5Hz_rms": 0.1148,
+        "prominent_peaks": []
+      },
+      "circles": {
+        "total_rms_0.05-19.5Hz": 0.1806,
+        "noise_floor_psd_5-19.5Hz": 0.0003061,
+        "noise_floor_density_sqrt": 0.0175,
+        "0.05-0.5Hz_rms": 0.1342,
+        "0.5-2.0Hz_rms": 0.06464,
+        "2.0-5.0Hz_rms": 0.06965,
+        "5.0-10.0Hz_rms": 0.05598,
+        "10.0-19.5Hz_rms": 0.04948,
+        "prominent_peaks": [
+          {
+            "f_hz": 3.3,
+            "prominence_db": 6.28
+          }
+        ]
+      }
+    },
+    "ay": {
+      "stopped": {
+        "total_rms_0.05-19.5Hz": 0.01841,
+        "noise_floor_psd_5-19.5Hz": 1.144e-05,
+        "noise_floor_density_sqrt": 0.003383,
+        "0.05-0.5Hz_rms": 0.002776,
+        "0.5-2.0Hz_rms": 0.004523,
+        "2.0-5.0Hz_rms": 0.009856,
+        "5.0-10.0Hz_rms": 0.01069,
+        "10.0-19.5Hz_rms": 0.009972,
+        "prominent_peaks": [
+          {
+            "f_hz": 2.8,
+            "prominence_db": 10.9
+          },
+          {
+            "f_hz": 9.6,
+            "prominence_db": 6.17
+          }
+        ]
+      },
+      "driving": {
+        "total_rms_0.05-19.5Hz": 0.5499,
+        "noise_floor_psd_5-19.5Hz": 0.004009,
+        "noise_floor_density_sqrt": 0.06332,
+        "0.05-0.5Hz_rms": 0.1603,
+        "0.5-2.0Hz_rms": 0.2246,
+        "2.0-5.0Hz_rms": 0.2539,
+        "5.0-10.0Hz_rms": 0.3546,
+        "10.0-19.5Hz_rms": 0.1896,
+        "prominent_peaks": [
+          {
+            "f_hz": 1.7,
+            "prominence_db": 10.7
+          },
+          {
+            "f_hz": 7.8,
+            "prominence_db": 8.94
+          }
+        ]
+      },
+      "circles": {
+        "total_rms_0.05-19.5Hz": 0.3637,
+        "noise_floor_psd_5-19.5Hz": 0.0006427,
+        "noise_floor_density_sqrt": 0.02535,
+        "0.05-0.5Hz_rms": 0.1436,
+        "0.5-2.0Hz_rms": 0.1828,
+        "2.0-5.0Hz_rms": 0.1826,
+        "5.0-10.0Hz_rms": 0.1993,
+        "10.0-19.5Hz_rms": 0.07207,
+        "prominent_peaks": [
+          {
+            "f_hz": 3.3,
+            "prominence_db": 8.37
+          },
+          {
+            "f_hz": 17.9,
+            "prominence_db": 6.68
+          }
+        ]
+      }
+    },
+    "az": {
+      "stopped": {
+        "total_rms_0.05-19.5Hz": 0.02827,
+        "noise_floor_psd_5-19.5Hz": 3.559e-05,
+        "noise_floor_density_sqrt": 0.005966,
+        "0.05-0.5Hz_rms": 0.003425,
+        "0.5-2.0Hz_rms": 0.007686,
+        "2.0-5.0Hz_rms": 0.01201,
+        "5.0-10.0Hz_rms": 0.01638,
+        "10.0-19.5Hz_rms": 0.01777,
+        "prominent_peaks": [
+          {
+            "f_hz": 5.6,
+            "prominence_db": 10.2
+          },
+          {
+            "f_hz": 9.1,
+            "prominence_db": 6.79
+          }
+        ]
+      },
+      "driving": {
+        "total_rms_0.05-19.5Hz": 0.3287,
+        "noise_floor_psd_5-19.5Hz": 0.00242,
+        "noise_floor_density_sqrt": 0.0492,
+        "0.05-0.5Hz_rms": 0.05018,
+        "0.5-2.0Hz_rms": 0.2147,
+        "2.0-5.0Hz_rms": 0.1516,
+        "5.0-10.0Hz_rms": 0.1309,
+        "10.0-19.5Hz_rms": 0.1388,
+        "prominent_peaks": [
+          {
+            "f_hz": 1.7,
+            "prominence_db": 12.3
+          }
+        ]
+      },
+      "circles": {
+        "total_rms_0.05-19.5Hz": 0.1767,
+        "noise_floor_psd_5-19.5Hz": 0.000483,
+        "noise_floor_density_sqrt": 0.02198,
+        "0.05-0.5Hz_rms": 0.02985,
+        "0.5-2.0Hz_rms": 0.1081,
+        "2.0-5.0Hz_rms": 0.1012,
+        "5.0-10.0Hz_rms": 0.0678,
+        "10.0-19.5Hz_rms": 0.0615,
+        "prominent_peaks": [
+          {
+            "f_hz": 1.5,
+            "prominence_db": 11.2
+          }
+        ]
+      }
+    },
+    "gx": {
+      "stopped": {
+        "total_rms_0.05-19.5Hz": 0.001002,
+        "noise_floor_psd_5-19.5Hz": 2.369e-08,
+        "noise_floor_density_sqrt": 0.0001539,
+        "0.05-0.5Hz_rms": 0.0003696,
+        "0.5-2.0Hz_rms": 0.0005223,
+        "2.0-5.0Hz_rms": 0.0004306,
+        "5.0-10.0Hz_rms": 0.0004572,
+        "10.0-19.5Hz_rms": 0.0004473,
+        "prominent_peaks": [
+          {
+            "f_hz": 6.3,
+            "prominence_db": 6.83
+          }
+        ]
+      },
+      "driving": {
+        "total_rms_0.05-19.5Hz": 0.04222,
+        "noise_floor_psd_5-19.5Hz": 5.544e-06,
+        "noise_floor_density_sqrt": 0.002355,
+        "0.05-0.5Hz_rms": 0.007881,
+        "0.5-2.0Hz_rms": 0.0242,
+        "2.0-5.0Hz_rms": 0.0293,
+        "5.0-10.0Hz_rms": 0.0154,
+        "10.0-19.5Hz_rms": 0.00624,
+        "prominent_peaks": [
+          {
+            "f_hz": 1.8,
+            "prominence_db": 13.8
+          },
+          {
+            "f_hz": 3.8,
+            "prominence_db": 9.27
+          },
+          {
+            "f_hz": 19.4,
+            "prominence_db": 6.09
+          }
+        ]
+      },
+      "circles": {
+        "total_rms_0.05-19.5Hz": 0.01455,
+        "noise_floor_psd_5-19.5Hz": 2.582e-07,
+        "noise_floor_density_sqrt": 0.0005082,
+        "0.05-0.5Hz_rms": 0.004627,
+        "0.5-2.0Hz_rms": 0.01103,
+        "2.0-5.0Hz_rms": 0.006771,
+        "5.0-10.0Hz_rms": 0.00456,
+        "10.0-19.5Hz_rms": 0.001403,
+        "prominent_peaks": [
+          {
+            "f_hz": 1.2,
+            "prominence_db": 9.63
+          },
+          {
+            "f_hz": 3.3,
+            "prominence_db": 6.02
+          }
+        ]
+      }
+    },
+    "gy": {
+      "stopped": {
+        "total_rms_0.05-19.5Hz": 0.001706,
+        "noise_floor_psd_5-19.5Hz": 1.274e-07,
+        "noise_floor_density_sqrt": 0.000357,
+        "0.05-0.5Hz_rms": 0.000298,
+        "0.5-2.0Hz_rms": 0.0005369,
+        "2.0-5.0Hz_rms": 0.0007062,
+        "5.0-10.0Hz_rms": 0.000917,
+        "10.0-19.5Hz_rms": 0.001092,
+        "prominent_peaks": [
+          {
+            "f_hz": 5.0,
+            "prominence_db": 6.84
+          },
+          {
+            "f_hz": 15.0,
+            "prominence_db": 6.15
+          }
+        ]
+      },
+      "driving": {
+        "total_rms_0.05-19.5Hz": 0.03199,
+        "noise_floor_psd_5-19.5Hz": 1.092e-05,
+        "noise_floor_density_sqrt": 0.003304,
+        "0.05-0.5Hz_rms": 0.008488,
+        "0.5-2.0Hz_rms": 0.02364,
+        "2.0-5.0Hz_rms": 0.01335,
+        "5.0-10.0Hz_rms": 0.01167,
+        "10.0-19.5Hz_rms": 0.008824,
+        "prominent_peaks": []
+      },
+      "circles": {
+        "total_rms_0.05-19.5Hz": 0.01499,
+        "noise_floor_psd_5-19.5Hz": 1.514e-06,
+        "noise_floor_density_sqrt": 0.00123,
+        "0.05-0.5Hz_rms": 0.006269,
+        "0.5-2.0Hz_rms": 0.00926,
+        "2.0-5.0Hz_rms": 0.006647,
+        "5.0-10.0Hz_rms": 0.006627,
+        "10.0-19.5Hz_rms": 0.003397,
+        "prominent_peaks": [
+          {
+            "f_hz": 6.4,
+            "prominence_db": 6.06
+          }
+        ]
+      }
+    },
+    "gz": {
+      "stopped": {
+        "total_rms_0.05-19.5Hz": 0.0006764,
+        "noise_floor_psd_5-19.5Hz": 2.148e-08,
+        "noise_floor_density_sqrt": 0.0001466,
+        "0.05-0.5Hz_rms": 0.0001301,
+        "0.5-2.0Hz_rms": 0.0002098,
+        "2.0-5.0Hz_rms": 0.0002828,
+        "5.0-10.0Hz_rms": 0.0003273,
+        "10.0-19.5Hz_rms": 0.0004576,
+        "prominent_peaks": []
+      },
+      "driving": {
+        "total_rms_0.05-19.5Hz": 0.02569,
+        "noise_floor_psd_5-19.5Hz": 3.502e-07,
+        "noise_floor_density_sqrt": 0.0005918,
+        "0.05-0.5Hz_rms": 0.02504,
+        "0.5-2.0Hz_rms": 0.003907,
+        "2.0-5.0Hz_rms": 0.00288,
+        "5.0-10.0Hz_rms": 0.002535,
+        "10.0-19.5Hz_rms": 0.001672,
+        "prominent_peaks": []
+      },
+      "circles": {
+        "total_rms_0.05-19.5Hz": 0.0346,
+        "noise_floor_psd_5-19.5Hz": 6.851e-08,
+        "noise_floor_density_sqrt": 0.0002617,
+        "0.05-0.5Hz_rms": 0.03413,
+        "0.5-2.0Hz_rms": 0.004685,
+        "2.0-5.0Hz_rms": 0.00241,
+        "5.0-10.0Hz_rms": 0.00196,
+        "10.0-19.5Hz_rms": 0.000746,
+        "prominent_peaks": [
+          {
+            "f_hz": 3.3,
+            "prominence_db": 6.92
+          }
+        ]
+      }
+    }
+  },
+  "spectrogram": {
+    "az": {
+      "pearson_r_speed_vs_log_power_5-19.5Hz": 0.854,
+      "pearson_r_speed_vs_log_power_0.5-5Hz": 0.734,
+      "median_power_5-19.5Hz_ratio_moving_over_stopped": 41.8,
+      "median_power_0.5-5Hz_ratio_moving_over_stopped": 128.0,
+      "n_frames": 920
+    },
+    "ax": {
+      "pearson_r_speed_vs_log_power_5-19.5Hz": 0.8,
+      "pearson_r_speed_vs_log_power_0.5-5Hz": 0.468,
+      "median_power_5-19.5Hz_ratio_moving_over_stopped": 63.9,
+      "median_power_0.5-5Hz_ratio_moving_over_stopped": 94.4,
+      "n_frames": 920
+    },
+    "gz": {
+      "pearson_r_speed_vs_log_power_5-19.5Hz": 0.761,
+      "pearson_r_speed_vs_log_power_0.5-5Hz": 0.669,
+      "median_power_5-19.5Hz_ratio_moving_over_stopped": 17.0,
+      "median_power_0.5-5Hz_ratio_moving_over_stopped": 196.0,
+      "n_frames": 920
+    }
+  },
+  "per_stop_peaks": [
+    {
+      "t_start_s": 104.5,
+      "t_end_s": 146.2,
+      "ax": {
+        "peak_hz": 4.4,
+        "peak_over_median_db": 11.5
+      },
+      "ay": {
+        "peak_hz": 2.8,
+        "peak_over_median_db": 7.25
+      },
+      "az": {
+        "peak_hz": 3.8,
+        "peak_over_median_db": 4.88
+      }
+    },
+    {
+      "t_start_s": 309.0,
+      "t_end_s": 328.05,
+      "ax": {
+        "peak_hz": 3.8,
+        "peak_over_median_db": 9.56
+      },
+      "ay": {
+        "peak_hz": 3.0,
+        "peak_over_median_db": 4.37
+      },
+      "az": {
+        "peak_hz": 13.6,
+        "peak_over_median_db": 3.47
+      }
+    },
+    {
+      "t_start_s": 587.2,
+      "t_end_s": 599.8,
+      "ax": {
+        "peak_hz": 3.4,
+        "peak_over_median_db": 11.8
+      },
+      "ay": {
+        "peak_hz": 2.8,
+        "peak_over_median_db": 8.6
+      },
+      "az": {
+        "peak_hz": 3.6,
+        "peak_over_median_db": 6.8
+      }
+    },
+    {
+      "t_start_s": 613.93,
+      "t_end_s": 653.1,
+      "ax": {
+        "peak_hz": 3.2,
+        "peak_over_median_db": 7.99
+      },
+      "ay": {
+        "peak_hz": 2.8,
+        "peak_over_median_db": 5.23
+      },
+      "az": {
+        "peak_hz": 9.2,
+        "peak_over_median_db": 5.75
+      }
+    },
+    {
+      "t_start_s": 810.53,
+      "t_end_s": 850.45,
+      "ax": {
+        "peak_hz": 3.0,
+        "peak_over_median_db": 13.0
+      },
+      "ay": {
+        "peak_hz": 2.8,
+        "peak_over_median_db": 10.4
+      },
+      "az": {
+        "peak_hz": 5.6,
+        "peak_over_median_db": 10.2
+      }
+    }
+  ],
+  "filters": {
+    "cutoff_hz": 2.0,
+    "fir": {
+      "method": "window (Hamming)",
+      "taps": 129,
+      "kaiser_estimate_taps_for_53dB_1Hz_transition": 127,
+      "gain_db_at_fc": -6.01,
+      "gain_db_at_3hz": -59.1,
+      "max_gain_db_at_or_above_3hz": -55.1,
+      "max_gain_db_at_or_above_5hz": -59.0,
+      "group_delay_s": 1.6
+    },
+    "butterworth": {
+      "order": 4,
+      "gain_db_at_fc": -3.01,
+      "gain_db_at_5hz": -33.4,
+      "gain_db_at_10hz": -64.0,
+      "group_delay_s_at_0.1hz": 0.2065,
+      "group_delay_s_at_1hz": 0.2362,
+      "group_delay_s_peak_passband": 0.3147
+    }
+  },
+  "filter_effects": {
+    "stopped_noise_reduction": {
+      "ax": {
+        "raw_std": 0.02102,
+        "fir_zero_phase_std": 0.006202,
+        "fir_zero_phase_variance_reduction_db": 10.6,
+        "butter_zero_phase_std": 0.006211,
+        "butter_zero_phase_variance_reduction_db": 10.6
+      },
+      "ay": {
+        "raw_std": 0.01882,
+        "fir_zero_phase_std": 0.005977,
+        "fir_zero_phase_variance_reduction_db": 9.96,
+        "butter_zero_phase_std": 0.006027,
+        "butter_zero_phase_variance_reduction_db": 9.89
+      },
+      "az": {
+        "raw_std": 0.02943,
+        "fir_zero_phase_std": 0.008624,
+        "fir_zero_phase_variance_reduction_db": 10.7,
+        "butter_zero_phase_std": 0.008699,
+        "butter_zero_phase_variance_reduction_db": 10.6
+      },
+      "gx": {
+        "raw_std": 0.001,
+        "fir_zero_phase_std": 0.0006165,
+        "fir_zero_phase_variance_reduction_db": 4.2,
+        "butter_zero_phase_std": 0.000611,
+        "butter_zero_phase_variance_reduction_db": 4.28
+      },
+      "gy": {
+        "raw_std": 0.001764,
+        "fir_zero_phase_std": 0.0006109,
+        "fir_zero_phase_variance_reduction_db": 9.21,
+        "butter_zero_phase_std": 0.0006065,
+        "butter_zero_phase_variance_reduction_db": 9.28
+      },
+      "gz": {
+        "raw_std": 0.0006933,
+        "fir_zero_phase_std": 0.0002592,
+        "fir_zero_phase_variance_reduction_db": 8.55,
+        "butter_zero_phase_std": 0.0002595,
+        "butter_zero_phase_variance_reduction_db": 8.53
+      }
+    },
+    "stopped_samples_used": 4103,
+    "moving_variance_fraction_kept_butter_zero_phase": {
+      "ax": 0.825,
+      "ay": 0.394,
+      "az": 0.356,
+      "gx": 0.327,
+      "gy": 0.565,
+      "gz": 0.994
+    },
+    "measured_lag_causal_vs_zero_phase_s_gz": {
+      "fir": 1.55,
+      "butter": 0.175
+    },
+    "lateral_accel_vs_yawrate_times_speed": {
+      "raw": {
+        "gain": 0.8035,
+        "pearson_r": 0.3922,
+        "residual_rms_m_s2": 0.5583,
+        "snr_db": -7.4
+      },
+      "fir_zero_phase": {
+        "gain": 0.8078,
+        "pearson_r": 0.6296,
+        "residual_rms_m_s2": 0.2953,
+        "snr_db": -1.83
+      },
+      "fir_causal": {
+        "gain": 0.6741,
+        "pearson_r": 0.4442,
+        "residual_rms_m_s2": 0.4027,
+        "snr_db": -6.09
+      },
+      "butter_zero_phase": {
+        "gain": 0.8056,
+        "pearson_r": 0.6263,
+        "residual_rms_m_s2": 0.2971,
+        "snr_db": -1.9
+      },
+      "butter_causal": {
+        "gain": 0.8504,
+        "pearson_r": 0.6201,
+        "residual_rms_m_s2": 0.3187,
+        "snr_db": -2.04
+      }
+    }
+  },
+  "velocity": {
+    "window_start_s": 104.5,
+    "window_s": 815.45,
+    "mean_ax_while_stopped_m_s2": 0.03578,
+    "std_of_per_stop_mean_ax_m_s2": 0.0821,
+    "min_max_per_stop_mean_ax_m_s2": [
+      -0.1121,
+      0.1242
+    ],
+    "raw_integration": {
+      "rmse_vs_gps_m_s": 2.41,
+      "final_value_m_s": -5.06
+    },
+    "bias_from_first_stop": {
+      "rmse_vs_gps_m_s": 24.51,
+      "final_value_m_s": -45.78
+    },
+    "bias_from_first_stop_plus_lowpass": {
+      "rmse_vs_gps_m_s": 24.52,
+      "final_value_m_s": -45.79
+    },
+    "zupt_raw": {
+      "rmse_vs_gps_m_s": 1.498,
+      "final_value_m_s": 8.225
+    },
+    "zupt_lowpass": {
+      "rmse_vs_gps_m_s": 1.498,
+      "final_value_m_s": 8.224
+    },
+    "max_abs_diff_zupt_raw_vs_zupt_lowpass_m_s": 0.04314
+  },
+  "mag_calibration": {
+    "hard_iron_center_uT": [
+      -2.987,
+      -0.6728
+    ],
+    "soft_iron_matrix": [
+      [
+        0.9736,
+        -0.03525
+      ],
+      [
+        -0.03525,
+        1.03
+      ]
+    ],
+    "circles_corrected_radius_cv": 0.0417,
+    "circles_raw_radius_cv_about_mean": 0.105,
+    "drive_corrected_radius_cv": 0.0987,
+    "circles_samples_used": 2879
+  },
+  "yaw": {
+    "gps_course_samples_used": 248,
+    "gyro_bias_first_stop_rad_s": -0.0002541,
+    "gyro_z_psd_floor_stopped": 2.148e-08,
+    "kalman_q_gyro": 1.074e-08,
+    "kalman_q_bias": 1e-08,
+    "kalman_R_stopped_deg": 1.72,
+    "mag_yaw_std_stopped_deg_raw": 1.72,
+    "mag_yaw_std_stopped_deg_lowpass": 1.33,
+    "gyro_yaw_max_abs_diff_raw_vs_lowpassed_rate_deg": 0.119,
+    "kalman_final_bias_rad_s": {
+      "kalman_R_stopped": 0.003186,
+      "kalman_R_5deg": 0.006066,
+      "kalman_R_20deg": 0.003768,
+      "kalman_R_5deg_qbias_1e-12": 0.000445
+    },
+    "gz_mean_per_stop_rad_s": [
+      -0.000254,
+      -5.94e-05,
+      -0.000795,
+      -7.32e-05,
+      0.00022
+    ],
+    "estimators": {
+      "gyro_integration_raw": {
+        "rms_deg_vs_gps_course": 5.98,
+        "offset_deg": 16.9
+      },
+      "gyro_integration_lowpassed_rate": {
+        "rms_deg_vs_gps_course": 5.97,
+        "offset_deg": 16.9
+      },
+      "magnetometer_raw": {
+        "rms_deg_vs_gps_course": 7.64,
+        "offset_deg": 11.5
+      },
+      "magnetometer_lowpass_2hz": {
+        "rms_deg_vs_gps_course": 7.54,
+        "offset_deg": 11.5
+      },
+      "vn100_onboard_yaw": {
+        "rms_deg_vs_gps_course": 4.87,
+        "offset_deg": -68.0
+      },
+      "complementary_tau1.6s": {
+        "rms_deg_vs_gps_course": 6.86,
+        "offset_deg": 11.6
+      },
+      "complementary_tau10s": {
+        "rms_deg_vs_gps_course": 6.26,
+        "offset_deg": 11.4
+      },
+      "complementary_tau50s": {
+        "rms_deg_vs_gps_course": 5.79,
+        "offset_deg": 11.1
+      },
+      "kalman_R_stopped": {
+        "rms_deg_vs_gps_course": 7.22,
+        "offset_deg": 11.8
+      },
+      "kalman_R_5deg": {
+        "rms_deg_vs_gps_course": 6.91,
+        "offset_deg": 11.7
+      },
+      "kalman_R_20deg": {
+        "rms_deg_vs_gps_course": 6.36,
+        "offset_deg": 11.2
+      },
+      "kalman_R_5deg_qbias_1e-12": {
+        "rms_deg_vs_gps_course": 6.2,
+        "offset_deg": 9.97
+      }
+    }
+  }
+}
