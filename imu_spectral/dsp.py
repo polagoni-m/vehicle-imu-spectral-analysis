@@ -101,10 +101,16 @@ def band_power(f: np.ndarray, pxx: np.ndarray, lo: float, hi: float) -> float:
 
 
 def stft_spectrogram(x: np.ndarray, fs: float, win_s: float = 4.0, hop_s: float = 1.0):
-    """Magnitude-squared STFT (PSD scaling) with a Hann window. Returns f, t, Sxx."""
+    """One-sided PSD per frame (units^2/Hz) from a Hann-window STFT. Returns f, t, Sxx.
+
+    ``fft_mode="onesided2X"`` doubles the non-DC/Nyquist bins so that integrating a frame over
+    frequency gives that frame's variance, the same convention as :func:`welch_psd`.
+    """
     nper = int(round(win_s * fs))
     hop = int(round(hop_s * fs))
-    sft = signal.ShortTimeFFT(signal.windows.hann(nper, sym=False), hop, fs, scale_to="psd")
+    sft = signal.ShortTimeFFT(
+        signal.windows.hann(nper, sym=False), hop, fs, fft_mode="onesided2X", scale_to="psd"
+    )
     sxx = sft.spectrogram(np.asarray(x, dtype=float) - np.mean(x), detr="constant")
     t = sft.t(len(x))
     keep = (t >= 0) & (t <= (len(x) - 1) / fs)

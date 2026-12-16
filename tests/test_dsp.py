@@ -139,6 +139,16 @@ def test_stft_locates_chirp_segments():
     assert np.all(peak_f[(ts > 35) & (ts < 55)] == pytest.approx(12.0, abs=0.25))
 
 
+def test_stft_frames_are_one_sided_psd():
+    rng = np.random.default_rng(3)
+    x = rng.normal(0.0, 0.5, int(600 * FS))
+    f, ts, s = dsp.stft_spectrogram(x, FS, win_s=4.0, hop_s=1.0)
+    inner = (ts > 5) & (ts < ts[-1] - 5)
+    # each frame integrates to the variance; the white level matches Welch (2 sigma^2 / fs)
+    assert np.mean(np.trapezoid(s[:, inner], f, axis=0)) == pytest.approx(0.25, rel=0.03)
+    assert np.mean(s[(f > 1) & (f < 19), :][:, inner]) == pytest.approx(2 * 0.25 / FS, rel=0.05)
+
+
 def test_runs():
     m = np.array([0, 1, 1, 0, 0, 1, 1, 1], bool)
     assert dsp.runs(m) == [(1, 3), (5, 8)]
