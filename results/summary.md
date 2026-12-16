@@ -76,7 +76,8 @@ Segments: 5 stopped runs (152.6 s), 8 moving runs (185.0 s), circles moving 71.2
     "gain_db_at_3hz": -59.1,
     "max_gain_db_at_or_above_3hz": -55.1,
     "max_gain_db_at_or_above_5hz": -59.0,
-    "group_delay_s": 1.6
+    "group_delay_s": 1.6,
+    "white_noise_variance_reduction_db_zero_phase": 10.5
   },
   "butterworth": {
     "order": 4,
@@ -85,7 +86,8 @@ Segments: 5 stopped runs (152.6 s), 8 moving runs (185.0 s), circles moving 71.2
     "gain_db_at_10hz": -64.0,
     "group_delay_s_at_0.1hz": 0.2065,
     "group_delay_s_at_1hz": 0.2362,
-    "group_delay_s_peak_passband": 0.3147
+    "group_delay_s_peak_passband": 0.3147,
+    "white_noise_variance_reduction_db_zero_phase": 10.5
   }
 }
 ```
@@ -265,6 +267,24 @@ Segments: 5 stopped runs (152.6 s), 8 moving runs (185.0 s), circles moving 71.2
     "kalman_R_5deg": 0.006066,
     "kalman_R_20deg": 0.003768,
     "kalman_R_5deg_qbias_1e-12": 0.000445
+  },
+  "kalman_bias_range_after_60s_rad_s": {
+    "kalman_R_stopped": [
+      -0.0146,
+      0.0362
+    ],
+    "kalman_R_5deg": [
+      -0.00943,
+      0.0154
+    ],
+    "kalman_R_20deg": [
+      -0.00375,
+      0.00405
+    ],
+    "kalman_R_5deg_qbias_1e-12": [
+      -0.000683,
+      0.00244
+    ]
   },
   "gz_mean_per_stop_rad_s": [
     -0.000254,

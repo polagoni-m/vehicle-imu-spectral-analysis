@@ -209,6 +209,11 @@ def filter_design(figdir):
     def at(f, m, x):
         return float(np.interp(x, f, m))
 
+    def white_noise_reduction_db(f, m_db):
+        """Variance reduction of white noise over 0..fs/2 by the zero-phase filter (|H|^4)."""
+        enbw = np.trapezoid(10 ** (4 * m_db / 20), f)
+        return 10 * np.log10((FS / 2) / enbw)
+
     info = {
         "cutoff_hz": FC,
         "fir": {
@@ -220,6 +225,7 @@ def filter_design(figdir):
             "max_gain_db_at_or_above_3hz": r(m1[f1 >= 3.0].max(), 3),
             "max_gain_db_at_or_above_5hz": r(m1[f1 >= 5.0].max(), 3),
             "group_delay_s": r(np.median(gd1[f1 < 1.0]) / FS, 4),
+            "white_noise_variance_reduction_db_zero_phase": r(white_noise_reduction_db(f1, m1), 3),
         },
         "butterworth": {
             "order": BUTTER_ORDER,
@@ -229,6 +235,7 @@ def filter_design(figdir):
             "group_delay_s_at_0.1hz": r(at(f2, gd2, 0.1) / FS, 4),
             "group_delay_s_at_1hz": r(at(f2, gd2, 1.0) / FS, 4),
             "group_delay_s_peak_passband": r(gd2[f2 <= FC].max() / FS, 4),
+            "white_noise_variance_reduction_db_zero_phase": r(white_noise_reduction_db(f2, m2), 3),
         },
     }
     return b_fir, sos, info
@@ -541,6 +548,9 @@ def yaw_study(d, stopped, dcal, b_fir, sos, figdir):
             np.rad2deg(np.max(np.abs(dsp.wrap_pi(yaw_gyro - yaw_gyro_lp)))), 3
         ),
         "kalman_final_bias_rad_s": {k: r(b[-1], 4) for k, b in kf_bias.items()},
+        "kalman_bias_range_after_60s_rad_s": {
+            k: [r(b[t > 60].min(), 3), r(b[t > 60].max(), 3)] for k, b in kf_bias.items()
+        },
         "gz_mean_per_stop_rad_s": [r(gz[a:b].mean(), 3) for a, b in stopped],
         "estimators": res,
     }
